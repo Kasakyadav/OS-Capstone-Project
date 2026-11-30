@@ -1,0 +1,47 @@
+test_alloc_exceeds_max (test_all.TestDeadlock.test_alloc_exceeds_max) ... ok
+test_detects_deadlock (test_all.TestDeadlock.test_detects_deadlock) ... ok
+test_invalid_matrix_shape (test_all.TestDeadlock.test_invalid_matrix_shape) ... ok
+test_invalid_pid (test_all.TestDeadlock.test_invalid_pid) ... ok
+test_no_deadlock (test_all.TestDeadlock.test_no_deadlock) ... ok
+test_request_exceeds_available (test_all.TestDeadlock.test_request_exceeds_available) ... ok
+test_request_exceeds_need (test_all.TestDeadlock.test_request_exceeds_need) ... ok
+test_request_granted (test_all.TestDeadlock.test_request_granted) ... ok
+test_request_unsafe_denied (test_all.TestDeadlock.test_request_unsafe_denied) ... ok
+test_safe_sequence (test_all.TestDeadlock.test_safe_sequence) ... ok
+test_bad_head (test_all.TestDisk.test_bad_head) ... ok
+test_empty_queue (test_all.TestDisk.test_empty_queue) ... ok
+test_known_totals (test_all.TestDisk.test_known_totals) ... ok
+test_out_of_range_request (test_all.TestDisk.test_out_of_range_request) ... ok
+test_request_at_last_cylinder (test_all.TestDisk.test_request_at_last_cylinder) ... ok
+test_single_request_boundary (test_all.TestDisk.test_single_request_boundary) ... ok
+test_sstf_beats_fcfs (test_all.TestDisk.test_sstf_beats_fcfs) ... ok
+test_bad_strategy (test_all.TestMemory.test_bad_strategy) ... ok
+test_best_fit_allocates_all (test_all.TestMemory.test_best_fit_allocates_all) ... ok
+test_empty_refs (test_all.TestMemory.test_empty_refs) ... ok
+test_first_fit_leaves_one (test_all.TestMemory.test_first_fit_leaves_one) ... ok
+test_frames_ge_unique_pages (test_all.TestMemory.test_frames_ge_unique_pages) ... ok
+test_invalid_frames (test_all.TestMemory.test_invalid_frames) ... ok
+test_negative_page (test_all.TestMemory.test_negative_page) ... ok
+test_one_frame_boundary (test_all.TestMemory.test_one_frame_boundary) ... ok
+test_optimal_is_never_worse (test_all.TestMemory.test_optimal_is_never_worse) ... ok
+test_textbook_fault_counts (test_all.TestMemory.test_textbook_fault_counts) ... ok
+test_bad_quantum (test_all.TestScheduler.test_bad_quantum) ... ok
+test_duplicate_pid (test_all.TestScheduler.test_duplicate_pid) ... ok
+test_empty_list (test_all.TestScheduler.test_empty_list) ... ok
+test_fcfs_order_and_wait (test_all.TestScheduler.test_fcfs_order_and_wait) ... ok
+test_idle_gap_handled (test_all.TestScheduler.test_idle_gap_handled) ... ok
+test_invalid_burst (test_all.TestScheduler.test_invalid_burst) ... ok
+test_negative_arrival (test_all.TestScheduler.test_negative_arrival) ... ok
+test_priority_picks_highest_first_after_p1 (test_all.TestScheduler.test_priority_picks_highest_first_after_p1) ... ok
+test_round_robin_response_better_than_fcfs (test_all.TestScheduler.test_round_robin_response_better_than_fcfs) ... ok
+test_single_process_boundary (test_all.TestScheduler.test_single_process_boundary) ... ok
+test_srtf_beats_fcfs (test_all.TestScheduler.test_srtf_beats_fcfs) ... ok
+test_bash_integration (test_all.TestUtilsAndBash.test_bash_integration) ... ok
+test_parse_garbage (test_all.TestUtilsAndBash.test_parse_garbage) ... ok
+test_parse_minimum (test_all.TestUtilsAndBash.test_parse_minimum) ... ok
+test_parse_ok (test_all.TestUtilsAndBash.test_parse_ok) ... ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 0.026s
+
+OK

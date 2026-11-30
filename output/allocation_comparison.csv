@@ -1,0 +1,4 @@
+Strategy,Unallocated,Internal frag,Unused partitions
+first-fit,1,559,400
+best-fit,0,433,100
+worst-fit,1,659,300

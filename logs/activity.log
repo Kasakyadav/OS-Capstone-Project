@@ -1,0 +1,105 @@
+2026-11-29 12:50:28,690 | INFO | Loaded dataset processes.json
+2026-11-29 12:50:28,690 | INFO | CPU scheduling: FCFS on 5 processes
+2026-11-29 12:50:28,690 | INFO | CPU scheduling: SJF on 5 processes
+2026-11-29 12:50:28,690 | INFO | CPU scheduling: SRTF on 5 processes
+2026-11-29 12:50:28,691 | INFO | CPU scheduling: Priority on 5 processes
+2026-11-29 12:50:28,691 | INFO | CPU scheduling: RR(q=2) on 5 processes
+2026-11-29 12:50:28,691 | INFO | CPU scheduling: RR(q=4) on 5 processes
+2026-11-29 12:50:28,691 | INFO | Loaded dataset memory.json
+2026-11-29 12:50:28,691 | INFO | Loaded dataset deadlock.json
+2026-11-29 12:50:28,691 | INFO | Banker safety check: SAFE P1->P3->P4->P0->P2
+2026-11-29 12:50:28,691 | INFO | Banker safety check: SAFE P1->P3->P4->P0->P2
+2026-11-29 12:50:28,691 | INFO | Request by P1 [1, 0, 2] GRANTED
+2026-11-29 12:50:28,691 | INFO | Banker safety check: UNSAFE
+2026-11-29 12:50:28,691 | WARNING | Request by P0 [3, 3, 0] DENIED (unsafe)
+2026-11-29 12:50:28,691 | INFO | Deadlock detection: ['P1', 'P2', 'P3', 'P4']
+2026-11-29 12:50:28,691 | INFO | Loaded dataset processes.json
+2026-11-29 12:50:28,691 | INFO | CPU scheduling: FCFS on 5 processes
+2026-11-29 12:50:28,691 | INFO | CPU scheduling: SJF on 5 processes
+2026-11-29 12:50:28,691 | INFO | CPU scheduling: SRTF on 5 processes
+2026-11-29 12:50:28,692 | INFO | CPU scheduling: Priority on 5 processes
+2026-11-29 12:50:28,692 | INFO | CPU scheduling: RR(q=2) on 5 processes
+2026-11-29 12:50:28,692 | INFO | CPU scheduling: RR(q=4) on 5 processes
+2026-11-29 12:50:29,452 | INFO | Loaded dataset memory.json
+2026-11-29 12:50:29,568 | INFO | Memory allocation first-fit: 1 unallocated
+2026-11-29 12:50:29,568 | INFO | Memory allocation best-fit: 0 unallocated
+2026-11-29 12:50:29,569 | INFO | Memory allocation worst-fit: 1 unallocated
+2026-11-29 12:50:29,569 | INFO | Loaded dataset disk.json
+2026-11-29 12:50:29,569 | INFO | Disk scheduling FCFS head=53
+2026-11-29 12:50:29,569 | INFO | Disk scheduling SSTF head=53
+2026-11-29 12:50:29,569 | INFO | Disk scheduling SCAN head=53
+2026-11-29 12:50:29,569 | INFO | Disk scheduling C-SCAN head=53
+2026-11-29 12:50:29,569 | INFO | Disk scheduling LOOK head=53
+2026-11-29 12:50:29,569 | INFO | Disk scheduling C-LOOK head=53
+2026-11-29 12:50:29,670 | INFO | Full analysis completed; outputs in /home/claude/os_capstone/output
+2026-11-29 12:50:29,716 | INFO | System info collected via Bash
+2026-11-29 12:50:53,923 | INFO | Deadlock detection: ['P1', 'P2', 'P3', 'P4']
+2026-11-29 12:50:53,923 | INFO | Deadlock detection: none
+2026-11-29 12:50:53,924 | INFO | Banker safety check: SAFE P1->P3->P4->P0->P2
+2026-11-29 12:50:53,924 | INFO | Request by P1 [1, 0, 2] GRANTED
+2026-11-29 12:50:53,924 | INFO | Banker safety check: UNSAFE
+2026-11-29 12:50:53,924 | WARNING | Request by P0 [3, 3, 0] DENIED (unsafe)
+2026-11-29 12:50:53,924 | INFO | Banker safety check: SAFE P1->P3->P4->P0->P2
+2026-11-29 12:50:53,925 | INFO | Memory allocation best-fit: 0 unallocated
+2026-11-29 12:50:53,925 | INFO | Memory allocation first-fit: 1 unallocated
+2026-11-29 12:50:53,949 | INFO | System info collected via Bash
+2026-11-29 12:50:54,004 | INFO | Deadlock detection: ['P1', 'P2', 'P3', 'P4']
+2026-11-29 12:50:54,004 | INFO | Deadlock detection: none
+2026-11-29 12:50:54,005 | INFO | Banker safety check: SAFE P1->P3->P4->P0->P2
+2026-11-29 12:50:54,005 | INFO | Request by P1 [1, 0, 2] GRANTED
+2026-11-29 12:50:54,005 | INFO | Banker safety check: UNSAFE
+2026-11-29 12:50:54,005 | WARNING | Request by P0 [3, 3, 0] DENIED (unsafe)
+2026-11-29 12:50:54,005 | INFO | Banker safety check: SAFE P1->P3->P4->P0->P2
+2026-11-29 12:50:54,005 | INFO | Memory allocation best-fit: 0 unallocated
+2026-11-29 12:50:54,005 | INFO | Memory allocation first-fit: 1 unallocated
+2026-11-29 12:50:54,029 | INFO | System info collected via Bash
+2026-11-29 12:51:15,396 | INFO | Application started
+2026-11-29 12:51:15,396 | WARNING | Invalid menu choice: '9'
+2026-11-29 12:51:15,397 | INFO | Loaded dataset processes.json
+2026-11-29 12:51:15,397 | INFO | CPU scheduling: SRTF on 5 processes
+2026-11-29 12:51:15,397 | INFO | Loaded dataset disk.json
+2026-11-29 12:51:15,397 | ERROR | Validation error: 'n' is not a valid integer
+2026-11-29 12:51:15,397 | WARNING | Invalid menu choice: '10'
+2026-11-29 12:51:15,397 | WARNING | Invalid menu choice: '50'
+2026-11-29 12:51:15,397 | WARNING | Invalid menu choice: '5 3 1'
+2026-11-29 12:51:15,397 | INFO | Application exited by user
+2026-11-29 12:51:15,457 | INFO | Application started
+2026-11-29 12:51:15,457 | ERROR | Validation error: P2: values must be >= 0
+2026-11-29 12:51:15,457 | INFO | Application exited by user
+2026-11-29 12:51:15,521 | INFO | Loaded dataset processes.json
+2026-11-29 12:51:15,521 | INFO | CPU scheduling: FCFS on 5 processes
+2026-11-29 12:51:15,521 | INFO | CPU scheduling: SJF on 5 processes
+2026-11-29 12:51:15,522 | INFO | CPU scheduling: SRTF on 5 processes
+2026-11-29 12:51:15,522 | INFO | CPU scheduling: Priority on 5 processes
+2026-11-29 12:51:15,522 | INFO | CPU scheduling: RR(q=2) on 5 processes
+2026-11-29 12:51:15,522 | INFO | CPU scheduling: RR(q=4) on 5 processes
+2026-11-29 12:51:15,522 | INFO | Loaded dataset memory.json
+2026-11-29 12:51:15,522 | INFO | Loaded dataset deadlock.json
+2026-11-29 12:51:15,522 | INFO | Banker safety check: SAFE P1->P3->P4->P0->P2
+2026-11-29 12:51:15,522 | INFO | Banker safety check: SAFE P1->P3->P4->P0->P2
+2026-11-29 12:51:15,522 | INFO | Request by P1 [1, 0, 2] GRANTED
+2026-11-29 12:51:15,522 | INFO | Banker safety check: UNSAFE
+2026-11-29 12:51:15,522 | WARNING | Request by P0 [3, 3, 0] DENIED (unsafe)
+2026-11-29 12:51:15,522 | INFO | Deadlock detection: ['P1', 'P2', 'P3', 'P4']
+2026-11-29 12:51:15,522 | INFO | Loaded dataset processes.json
+2026-11-29 12:51:15,522 | INFO | CPU scheduling: FCFS on 5 processes
+2026-11-29 12:51:15,522 | INFO | CPU scheduling: SJF on 5 processes
+2026-11-29 12:51:15,523 | INFO | CPU scheduling: SRTF on 5 processes
+2026-11-29 12:51:15,523 | INFO | CPU scheduling: Priority on 5 processes
+2026-11-29 12:51:15,523 | INFO | CPU scheduling: RR(q=2) on 5 processes
+2026-11-29 12:51:15,523 | INFO | CPU scheduling: RR(q=4) on 5 processes
+2026-11-29 12:51:16,111 | INFO | Loaded dataset memory.json
+2026-11-29 12:51:16,263 | INFO | Memory allocation first-fit: 1 unallocated
+2026-11-29 12:51:16,263 | INFO | Memory allocation best-fit: 0 unallocated
+2026-11-29 12:51:16,264 | INFO | Memory allocation worst-fit: 1 unallocated
+2026-11-29 12:51:16,264 | INFO | Loaded dataset disk.json
+2026-11-29 12:51:16,264 | INFO | Disk scheduling FCFS head=53
+2026-11-29 12:51:16,265 | INFO | Disk scheduling SSTF head=53
+2026-11-29 12:51:16,265 | INFO | Disk scheduling SCAN head=53
+2026-11-29 12:51:16,265 | INFO | Disk scheduling C-SCAN head=53
+2026-11-29 12:51:16,265 | INFO | Disk scheduling LOOK head=53
+2026-11-29 12:51:16,265 | INFO | Disk scheduling C-LOOK head=53
+2026-11-29 12:51:16,360 | INFO | Full analysis completed; outputs in /home/claude/os_capstone/output
+2026-11-29 12:51:16,382 | INFO | System info collected via Bash
+2026-11-30 11:31:04,587 | INFO | Application started
+2026-11-30 11:31:07,566 | INFO | Application exited by user

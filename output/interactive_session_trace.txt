@@ -1,0 +1,104 @@
+
+==============================================
+   OS RESOURCE MANAGEMENT SIMULATOR
+==============================================
+ 1. CPU Scheduling
+ 2. Memory Management
+ 3. Deadlock Management (Banker's)
+ 4. Disk Scheduling
+ 5. Performance Analysis & Charts
+ 6. System / Disk Analysis (Bash)
+ 0. Exit
+Select option: Invalid option, please choose 0-6.
+
+==============================================
+   OS RESOURCE MANAGEMENT SIMULATOR
+==============================================
+ 1. CPU Scheduling
+ 2. Memory Management
+ 3. Deadlock Management (Banker's)
+ 4. Disk Scheduling
+ 5. Performance Analysis & Charts
+ 6. System / Disk Analysis (Bash)
+ 0. Exit
+Select option: Use sample dataset? [Y/n]:  1. FCFS
+ 2. SJF
+ 3. SRTF
+ 4. Priority
+ 5. RR(q=2)
+ 6. RR(q=4)
+ 7. Round Robin (custom quantum)
+Choose algorithm: 
+--- SRTF ---
+| P1 | P2 | P4 | P5 | P4 | P1 | P3 |
+0    1    5    6    8    12   19   28
++-----+---------+-------+------------+-----+---------+----------+
+| PID | Arrival | Burst | Completion | TAT | Waiting | Response |
++-----+---------+-------+------------+-----+---------+----------+
+| P1  | 0       | 8     | 19         | 19  | 11      | 0        |
+| P2  | 1       | 4     | 5          | 4   | 0       | 0        |
+| P3  | 2       | 9     | 28         | 26  | 17      | 17       |
+| P4  | 3       | 5     | 12         | 9   | 4       | 2        |
+| P5  | 6       | 2     | 8          | 2   | 0       | 0        |
++-----+---------+-------+------------+-----+---------+----------+
+Avg WT=6.4  Avg TAT=12.0  Avg RT=3.8  CPU Util=100.0%  Throughput=0.179
+
+==============================================
+   OS RESOURCE MANAGEMENT SIMULATOR
+==============================================
+ 1. CPU Scheduling
+ 2. Memory Management
+ 3. Deadlock Management (Banker's)
+ 4. Disk Scheduling
+ 5. Performance Analysis & Charts
+ 6. System / Disk Analysis (Bash)
+ 0. Exit
+Select option: Use sample dataset? [Y/n]: Total cylinders: [INPUT ERROR] 'n' is not a valid integer
+
+==============================================
+   OS RESOURCE MANAGEMENT SIMULATOR
+==============================================
+ 1. CPU Scheduling
+ 2. Memory Management
+ 3. Deadlock Management (Banker's)
+ 4. Disk Scheduling
+ 5. Performance Analysis & Charts
+ 6. System / Disk Analysis (Bash)
+ 0. Exit
+Select option: Invalid option, please choose 0-6.
+
+==============================================
+   OS RESOURCE MANAGEMENT SIMULATOR
+==============================================
+ 1. CPU Scheduling
+ 2. Memory Management
+ 3. Deadlock Management (Banker's)
+ 4. Disk Scheduling
+ 5. Performance Analysis & Charts
+ 6. System / Disk Analysis (Bash)
+ 0. Exit
+Select option: Invalid option, please choose 0-6.
+
+==============================================
+   OS RESOURCE MANAGEMENT SIMULATOR
+==============================================
+ 1. CPU Scheduling
+ 2. Memory Management
+ 3. Deadlock Management (Banker's)
+ 4. Disk Scheduling
+ 5. Performance Analysis & Charts
+ 6. System / Disk Analysis (Bash)
+ 0. Exit
+Select option: Invalid option, please choose 0-6.
+
+==============================================
+   OS RESOURCE MANAGEMENT SIMULATOR
+==============================================
+ 1. CPU Scheduling
+ 2. Memory Management
+ 3. Deadlock Management (Banker's)
+ 4. Disk Scheduling
+ 5. Performance Analysis & Charts
+ 6. System / Disk Analysis (Bash)
+ 0. Exit
+Select option: Goodbye!
